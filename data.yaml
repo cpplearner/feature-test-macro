@@ -2319,7 +2319,9 @@ library:
     cppreference-description: 'Carry-less product: {{lc|std::clmul}}'
     std: C++29
   support:
-    clang: null
+    clang:
+    - since: C++29
+      value: 202611
     gcc:
     - since: C++29
       value: 202611
@@ -3071,7 +3073,9 @@ library:
   - value: 202611
     papers: LWG3889
   support:
-    clang: null
+    clang:
+    - since: C++20
+      value: 202611
     gcc: null
     msvc: null
 - name: __cpp_lib_destroying_delete
@@ -3182,7 +3186,13 @@ library:
     papers: P1001R2
     cppreference-description: '{{ltt|cpp/algorithm/execution_policy_tag_t|std::execution::unsequenced_policy}}'
   support:
-    clang: null
+    clang:
+    - since: C++17
+      depends: _LIBCPP_HAS_EXPERIMENTAL_PSTL
+      value: 201603
+    - since: C++20
+      depends: _LIBCPP_HAS_EXPERIMENTAL_PSTL
+      value: 201902
     gcc:
     - since: C++17
       value: 201902
@@ -4984,6 +4994,8 @@ library:
       value: 202110
     - since: C++26
       value: 202506
+    - since: C++29
+      value: 202611
     gcc:
     - since: C++17
       value: 201606
@@ -5048,7 +5060,10 @@ library:
     papers: P3179R9
     cppreference-description: Parallel range algorithms
   support:
-    clang: null
+    clang:
+    - since: C++17
+      depends: _LIBCPP_HAS_EXPERIMENTAL_PSTL
+      value: 201603
     gcc:
     - since: C++17
       value: 201603
@@ -5285,7 +5300,9 @@ library:
     papers: P2374R4 P2540R1
     cppreference-description: '{{l2tt std|cpp/ranges/cartesian_product_view}}'
   support:
-    clang: null
+    clang:
+    - since: C++23
+      value: 202207
     gcc:
     - since: C++23
       value: 202207
@@ -5635,7 +5652,10 @@ library:
     papers: P2545R4
     cppreference-description: '{{header|rcu}}: Read-Copy Update (RCU)'
   support:
-    clang: null
+    clang:
+    - since: C++26
+      depends: _LIBCPP_HAS_RCU
+      value: 202306
     gcc: null
     msvc: null
 - name: __cpp_lib_reference_from_temporary
