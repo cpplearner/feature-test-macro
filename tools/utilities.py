@@ -178,6 +178,9 @@ class TestsuiteGenerator:
             return None
 
 def infer_std(row):
+    if 'std' in row:
+        return row['std']
+
     for std, __cplusplus in standards:
         if __cplusplus is None or row['value'] <= __cplusplus:
             return std

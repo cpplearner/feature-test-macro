@@ -123,6 +123,19 @@ attributes:
     - since: C++20
       value: 201803
 language:
+- name: __cpp_0o_octals
+  rows:
+  - value: 202611
+    papers: P0085R5
+    cppreference-description: '{{tt|Oo}}... adding a coherent character sequence to
+      begin octal-literals'
+    std: C++29
+  support:
+    clang: null
+    gcc:
+    - since: C++29
+      value: 202611
+    msvc: null
 - name: __cpp_aggregate_bases
   rows:
   - value: 201603
@@ -250,6 +263,18 @@ language:
       value: 201304
     msvc:
     - value: 201304
+- name: __cpp_break_label
+  rows:
+  - value: 202611
+    papers: P3568R4
+    cppreference-description: '{{c/core|break}} label; and {{c/core|continue}} label;'
+    std: C++29
+  support:
+    clang: null
+    gcc:
+    - since: C++29
+      value: 202611
+    msvc: null
 - name: __cpp_capture_star_this
   rows:
   - value: 201603
@@ -309,6 +334,7 @@ language:
     papers: P3822R2
     cppreference-description: Conditional noexcept specifiers in [[cpp/language/requires#Compound
       requirements|compound requirements]]
+    std: C++29
   support:
     clang:
     - since: C++20
@@ -518,7 +544,11 @@ language:
   - value: 202502
     papers: P2900R14
     cppreference-description: '[[cpp/language/contracts|Contracts]]'
-  - value: 202606
+  - value: 202611
+    papers: P4451R2
+    cppreference-description: Always-enforced labels for contracts
+    std: C++26
+  - value: 202612
     papers: P3097R3
     cppreference-description: '[[cpp/language/contracts|Contracts]] for [[cpp/language/virtual|virtual
       functions]]'
@@ -629,6 +659,7 @@ language:
     papers: P2287R6
     cppreference-description: '[[cpp/language/initialization|Designated initializers]]
       for base classes'
+    std: C++29
   support:
     clang:
     - since: C++20
@@ -1021,6 +1052,7 @@ language:
     cppreference-description: Named [[cpp/language/escape|universal character escapes]]
   - value: 202606
     papers: P3733R1
+    std: C++29
   support:
     clang:
     - value: 202606
@@ -1124,6 +1156,7 @@ language:
   - value: 202606
     papers: P3670R4
     cppreference-description: '[[cpp/language/pack_indexing|Pack indexing]] for templates'
+    std: C++29
   support:
     clang:
     - value: 202311
@@ -1153,6 +1186,7 @@ language:
     papers: P3540R3
     cppreference-description: '[[cpp/preprocessor/embed|{{tt|#embed}}]] {{ltt|cpp/preprocessor/embed#offset
       parameter|offset}} parameter'
+    std: C++29
   support:
     clang:
     - value: 202502
@@ -1678,6 +1712,16 @@ library:
     msvc:
     - since: C++17
       value: 201606
+- name: __cpp_lib_any_view
+  header_list: ranges
+  rows:
+  - value: 202611
+    papers: P3411R7
+    std: C++29
+  support:
+    clang: null
+    gcc: null
+    msvc: null
 - name: __cpp_lib_apply
   header_list: tuple type_traits
   rows:
@@ -1697,6 +1741,8 @@ library:
     gcc:
     - since: C++17
       value: 201603
+    - since: C++26
+      value: 202506
     msvc:
     - since: C++17
       value: 201603
@@ -2059,9 +2105,11 @@ library:
   - value: 202606
     papers: P3793R2
     cppreference-description: '{{lc|std::shl}} and {{lc|std::shr}}'
+    std: C++29
   - value: 202607
     papers: P3104R6
     cppreference-description: '{{header|bit}}: bit permutations'
+    std: C++29
   support:
     clang:
     - since: C++20
@@ -2263,6 +2311,19 @@ library:
     msvc:
     - since: C++17
       value: 201603
+- name: __cpp_lib_clmul
+  header_list: numeric
+  rows:
+  - value: 202611
+    papers: P3642R8
+    cppreference-description: 'Carry-less product: {{lc|std::clmul}}'
+    std: C++29
+  support:
+    clang: null
+    gcc:
+    - since: C++29
+      value: 202611
+    msvc: null
 - name: __cpp_lib_common_reference
   header_list: type_traits
   rows:
@@ -3004,6 +3065,15 @@ library:
       depends: _GLIBCXX_USE_CXX11_ABI && __cpp_impl_reflection >= 202506L
       value: 202506
     msvc: null
+- name: __cpp_lib_destroy_at
+  header_list: memory
+  rows:
+  - value: 202611
+    papers: LWG3889
+  support:
+    clang: null
+    gcc: null
+    msvc: null
 - name: __cpp_lib_destroying_delete
   header_list: new
   rows:
@@ -3133,6 +3203,7 @@ library:
   - value: 202606
     papers: P3798R1
     cppreference-description: '{{lc|std::expected::has_error()}}'
+    std: C++29
   support:
     clang:
     - since: C++23
@@ -4001,6 +4072,10 @@ library:
   - value: 202606
     papers: P3428R4
     cppreference-description: Hazard pointer batches
+    std: C++29
+  - value: 202611
+    papers: P3427R9
+    std: C++29
   support:
     clang: null
     gcc: null
@@ -4134,12 +4209,11 @@ library:
   rows:
   - value: 201304
     papers: N3658
-    cppreference-description: '[[cpp/utility/integer_sequence|Compile-time integer
-      sequences]]'
+    cppreference-description: '[[cpp/meta/integer_sequence|Compile-time integer sequences]]'
   - value: 202511
     papers: P1789R3
-    cppreference-description: Making {{lc|std::integer_sequence}} usable in structured
-      bindings and expansion statements
+    cppreference-description: Making {{ltt std|cpp/meta/integer_sequence}} usable
+      in structured bindings and expansion statements
   support:
     clang:
     - since: C++14
@@ -4635,6 +4709,7 @@ library:
   - value: 202606
     papers: P3091R6
     cppreference-description: Better lookup function for map containers
+    std: C++29
   support:
     clang: null
     gcc: null
@@ -4696,6 +4771,7 @@ library:
     cppreference-description: '{{lc|std::dims}} for {{lc|std::mdspan}}'
   - value: 202606
     papers: P3242R4
+    std: C++29
   support:
     clang:
     - since: C++23
@@ -4716,6 +4792,7 @@ library:
   - value: 202606
     papers: P3242R4
     cppreference-description: '{{lc|std::mdspan}} copy and fill operations'
+    std: C++29
   support:
     clang: null
     gcc: null
@@ -4894,6 +4971,9 @@ library:
   - value: 202506
     papers: P2988R12
     cppreference-description: '{{lc|std::optional<T&>}}'
+  - value: 202611
+    papers: P4189R0
+    std: C++29
   support:
     clang:
     - since: C++17
@@ -5004,6 +5084,7 @@ library:
   - value: 202606
     papers: P3125R6
     cppreference-description: Pointer tagging
+    std: C++29
   support:
     clang: null
     gcc: null
@@ -5414,6 +5495,16 @@ library:
     papers: P2846R6
     cppreference-description: '{{l2tt std|cpp/ranges/approximately_sized_range}} and
       {{l2tt std|cpp/ranges/reserve_hint}}'
+  support:
+    clang: null
+    gcc: null
+    msvc: null
+- name: __cpp_lib_ranges_slice
+  header_list: ranges
+  rows:
+  - value: 202611
+    papers: P3216R6
+    std: C++29
   support:
     clang: null
     gcc: null
@@ -5857,6 +5948,7 @@ library:
   - value: 202606
     papers: P3319R6
     cppreference-description: '{{lc|std::simd::iota}}'
+    std: C++29
   support:
     clang: null
     gcc: null
@@ -5867,9 +5959,22 @@ library:
   - value: 202606
     papers: P3793R2
     cppreference-description: '{{lc|std::simd::shl}} and {{lc|std::simd::shr}}'
+    std: C++29
   - value: 202607
     papers: P3772R2
     cppreference-description: '{{header|simd}}: bit permutations'
+    std: C++29
+  support:
+    clang: null
+    gcc: null
+    msvc: null
+- name: __cpp_lib_simd_clmul
+  header_list: simd
+  rows:
+  - value: 202611
+    papers: P3642R8
+    cppreference-description: 'Carry-less product: {{lc|std::clmul}} for {{lc|std::simd}}'
+    std: C++29
   support:
     clang: null
     gcc: null
@@ -6213,6 +6318,20 @@ library:
     msvc:
     - since: C++17
       value: 201803
+- name: __cpp_lib_structural_types
+  header_list: string_view span tuple variant optional
+  rows:
+  - value: 202611
+    papers: P3861R1
+    cppreference-description: Pragmatic approach to standard structural types
+    std: C++26
+  support:
+    clang: null
+    gcc:
+    - since: C++26
+      depends: __has_cpp_attribute(__gnu__::__structural_type__)
+      value: 202611
+    msvc: null
 - name: __cpp_lib_submdspan
   header_list: mdspan
   rows:
@@ -6287,6 +6406,7 @@ library:
   - value: 202606
     papers: P2019R9
     cppreference-description: Thread attributes
+    std: C++29
   support:
     clang: null
     gcc: null
@@ -6359,6 +6479,7 @@ library:
     papers: P3505R4
     cppreference-description: Fixing the default floating-point representation in
       {{lc|std::to_chars}}
+    cppreference-treats-as-dr-against: C++17
   support:
     clang: null
     gcc:
@@ -6665,6 +6786,7 @@ library:
   - value: 202606
     papers: P3052R2
     cppreference-description: '{{lc|view_interface::at()}}'
+    std: C++29
   support:
     clang:
     - since: C++29
