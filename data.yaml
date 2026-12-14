@@ -2988,6 +2988,9 @@ library:
     - since: C++26
       depends: __cpp_contracts >= 202502L
       value: 202502
+    - since: C++26
+      depends: __cpp_contracts >= 202611L
+      value: 202611
     msvc: null
 - name: __cpp_lib_copyable_function
   header_list: functional
