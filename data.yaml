@@ -886,7 +886,8 @@ language:
     clang: null
     gcc:
     - since: C++26
-      option: -freflection
+      value: 202603
+    - option: -freflection
       value: 202603
     msvc: null
 - name: __cpp_impl_three_way_comparison
