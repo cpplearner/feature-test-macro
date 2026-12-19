@@ -2982,6 +2982,8 @@ library:
   - value: 202502
     papers: P2900R14
     cppreference-description: '{{header|contracts}}: Contracts support'
+  - value: 202611
+    papers: P4451R2
   support:
     clang: null
     gcc:
@@ -3192,10 +3194,10 @@ library:
   support:
     clang:
     - since: C++17
-      depends: _LIBCPP_HAS_EXPERIMENTAL_PSTL
+      depends: _LIBCPP_HAS_EXPERIMENTAL_LIBRARY
       value: 201603
     - since: C++20
-      depends: _LIBCPP_HAS_EXPERIMENTAL_PSTL
+      depends: _LIBCPP_HAS_EXPERIMENTAL_LIBRARY
       value: 201902
     gcc:
     - since: C++17
@@ -3341,6 +3343,15 @@ library:
     msvc:
     - since: C++20
       value: 202304
+- name: __cpp_lib_format_error_code
+  header_list: system_error
+  rows:
+  - value: 202606
+    papers: P3395R6 LWG4605
+  support:
+    clang: null
+    gcc: null
+    msvc: null
 - name: __cpp_lib_format_path
   header_list: filesystem
   rows:
@@ -5066,7 +5077,7 @@ library:
   support:
     clang:
     - since: C++17
-      depends: _LIBCPP_HAS_EXPERIMENTAL_PSTL
+      depends: _LIBCPP_HAS_EXPERIMENTAL_LIBRARY
       value: 201603
     gcc:
     - since: C++17
@@ -6390,7 +6401,7 @@ library:
   support:
     clang:
     - since: C++20
-      depends: _LIBCPP_HAS_EXPERIMENTAL_SYNCSTREAM
+      depends: _LIBCPP_HAS_EXPERIMENTAL_LIBRARY
       value: 201803
     gcc:
     - since: C++20
